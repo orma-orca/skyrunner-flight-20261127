@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover&seed=1"
+  },
+  {
+    "name": "2-cockpit.jpg",
+    "query": "?shot=cockpit&seed=1"
+  },
+  {
+    "name": "3-flare.jpg",
+    "query": "?shot=flare&seed=1"
+  },
+  {
+    "name": "4-canyon.jpg",
+    "query": "?shot=canyon&seed=1"
+  }
+]
